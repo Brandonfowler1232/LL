@@ -1,0 +1,71 @@
+{
+  "sec_user_agent": "Brandon Fowler brandon@stoiclearning.io",
+  
+  "check_interval_minutes": 5,
+  
+  "filing_types": [
+    "8-K",
+    "10-Q",
+    "10-K",
+    "4",
+    "DEF 14A"
+  ],
+  
+  "companies": {
+    "LMT": "0000936468",
+    "RTX": "0001739446",
+    "GE": "0001329003",
+    "BA": "0000012927",
+    "ETN": "0001551182",
+    "VRT": "0001665385",
+    "CAT": "0000018230",
+    "DE": "0000315189",
+    "UNP": "0000100885",
+    "UAL": "0000100517",
+    "LLY": "0000059478",
+    "NVO": "0000353278",
+    "MRK": "0000310158",
+    "ABBV": "0001551152",
+    "ISRG": "0001035267",
+    "SYK": "0000310764",
+    "UNH": "0000731766",
+    "HUM": "0000049071",
+    "REGN": "0000872589",
+    "VRTX": "0000875320"
+  },
+  
+  "notifications": {
+    "email": {
+      "enabled": true,
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 465,
+      "use_ssl": true,
+      "smtp_username": "brandon@stoiclearning.io",
+      "smtp_password": "tvfcomlghsqatocf",
+      "from_email": "brandon@stoiclearning.io",
+      "to_email": "brandon@stoiclearning.io"
+    },
+    
+    "discord": {
+      "enabled": false,
+      "webhook_url": "https://discord.com/api/webhooks/YOUR_WEBHOOK_URL",
+      "bot_name": "SEC Filing Bot"
+    },
+    
+    "pushover": {
+      "enabled": false,
+      "app_token": "YOUR_APP_TOKEN",
+      "user_key": "YOUR_USER_KEY",
+      "priority": 1,
+      "sound": "pushover"
+    },
+    
+    "sms": {
+      "enabled": false,
+      "account_sid": "YOUR_TWILIO_ACCOUNT_SID",
+      "auth_token": "YOUR_TWILIO_AUTH_TOKEN",
+      "from_number": "+1234567890",
+      "to_number": "+1234567890"
+    }
+  }
+}

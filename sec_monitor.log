@@ -1,0 +1,48 @@
+2026-03-03 13:41:04,123 - INFO - SEC Monitor initialized
+2026-03-03 13:41:04,124 - INFO - Monitoring 20 companies
+2026-03-03 13:41:04,124 - INFO - Filing types: 8-K, 10-Q, 10-K, 4, DEF 14A
+2026-03-03 13:41:04,124 - INFO - Starting continuous monitoring...
+2026-03-03 13:41:04,124 - INFO - Check interval: 5 minutes
+2026-03-03 13:41:04,125 - INFO - 
+Cycle #1
+2026-03-03 13:41:04,125 - INFO - ============================================================
+2026-03-03 13:41:04,125 - INFO - Starting check cycle at 13:41:04
+2026-03-03 13:41:22,093 - INFO - NEW FILING: ISRG - 4 (13.7h old)
+2026-03-03 13:41:22,093 - INFO - NEW FILING: ISRG - 4 (13.7h old)
+2026-03-03 13:41:22,308 - ERROR - Email failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 586e51a60fabf-4160cf93b49sm15894154fac.5 - gsmtp')
+2026-03-03 13:41:22,458 - ERROR - Email failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 46e09a7af769-7d58647b17esm13798355a34.8 - gsmtp')
+2026-03-03 13:41:28,515 - INFO - Check cycle complete: 2 new filings found
+2026-03-03 13:41:28,515 - INFO - Waiting 5 minutes until next check...
+2026-03-03 13:43:31,559 - INFO - 
+Monitoring stopped by user
+2026-03-03 13:45:13,428 - INFO - SEC Monitor initialized
+2026-03-03 13:45:13,429 - INFO - Monitoring 20 companies
+2026-03-03 13:45:13,429 - INFO - Filing types: 8-K, 10-Q, 10-K, 4, DEF 14A
+2026-03-03 13:45:13,429 - INFO - Starting continuous monitoring...
+2026-03-03 13:45:13,429 - INFO - Check interval: 5 minutes
+2026-03-03 13:45:13,430 - INFO - 
+Cycle #1
+2026-03-03 13:45:13,430 - INFO - ============================================================
+2026-03-03 13:45:13,430 - INFO - Starting check cycle at 13:45:13
+2026-03-03 13:45:37,475 - INFO - Check cycle complete: No new filings
+2026-03-03 13:45:37,475 - INFO - Waiting 5 minutes until next check...
+2026-03-03 13:50:37,475 - INFO - 
+Cycle #2
+2026-03-03 13:50:37,476 - INFO - ============================================================
+2026-03-03 13:50:37,476 - INFO - Starting check cycle at 13:50:37
+2026-03-03 13:51:01,416 - INFO - Check cycle complete: No new filings
+2026-03-03 13:51:01,416 - INFO - Waiting 5 minutes until next check...
+2026-03-03 13:56:01,417 - INFO - 
+Cycle #3
+2026-03-03 13:56:01,417 - INFO - ============================================================
+2026-03-03 13:56:01,418 - INFO - Starting check cycle at 13:56:01
+2026-03-03 13:56:25,428 - INFO - Check cycle complete: No new filings
+2026-03-03 13:56:25,429 - INFO - Waiting 5 minutes until next check...
+2026-03-03 14:01:25,429 - INFO - 
+Cycle #4
+2026-03-03 14:01:25,430 - INFO - ============================================================
+2026-03-03 14:01:25,430 - INFO - Starting check cycle at 14:01:25
+2026-03-03 14:01:49,749 - INFO - Check cycle complete: No new filings
+2026-03-03 14:01:49,749 - INFO - Waiting 5 minutes until next check...
+2026-03-03 14:06:47,330 - INFO - 
+Monitoring stopped by user
